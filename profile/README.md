@@ -1,10 +1,6 @@
-<p align="right">
-  <strong>EN</strong> · <a href="https://github.com/aiad-lab/.github/blob/main/profile/README.ko.md">KR</a>
-</p>
-
 # AIAD Lab
 
-**Kunsan National University · Est. March 2026**
+**Kunsan National University · Est. March 2026** &nbsp; | &nbsp; **EN** · [KR](https://github.com/aiad-lab/.github/blob/main/profile/README.ko.md)
 
 ### We build AI to protect people and shape the future.
 
