@@ -4,11 +4,30 @@
 
 ### We build AI to protect people and shape the future.
 
-At AIAD Lab, we develop intelligent systems that detect anomalies, 
-anticipate threats, and enhance public safety.
+At AIAD Lab, we develop intelligent systems that detect anomalies, anticipate threats, and enhance public safety. Our research extends across cybersecurity, physical AI safety, biomedical engineering, and next-generation computing.
 
-Our research spans three core areas:
+## Research Areas
 
-- **Shield AI** — Anomaly detection and intelligent threat prevention.
-- **Biomedical AI** — AI-driven approaches to healthcare and life sciences.
-- **Neuromorphic AI** — Brain-inspired intelligence for next-generation computing.
+**Anomaly Detection & Shield AI**
+
+- Real-time financial fraud detection
+- Log-based cyber threat detection
+- Safety and security of robotics and autonomous systems
+
+**Biomedical AI**
+
+- DNA anomaly detection and AI-assisted DNA repair research for cancer treatment
+
+**Neuromorphic AI**
+
+- Energy-efficient Spiking Neural Networks (SNNs) for next-generation AI hardware
+
+**Industrial AI & Digital Twins**
+
+- AI-driven process optimization and energy efficiency for carbon neutrality
+
+## Connect with Us
+
+We welcome research collaborations and applications from prospective undergraduate and graduate researchers.
+
+[Website](https://aiadlab.org/) · [Publications](https://aiadlab.org/publications) · [Projects](https://aiadlab.org/projects) · [Contact](mailto:jko@kunsan.ac.kr)
