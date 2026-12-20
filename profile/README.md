@@ -1,6 +1,6 @@
 # AIAD Lab
 
-**AI-Based Anomaly Detection Lab** · Kunsan National University
+**Kunsan National University · Est. March 2026**
 
 ### We build AI to protect people and shape the future.
 
