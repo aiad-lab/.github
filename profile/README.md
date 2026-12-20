@@ -8,7 +8,7 @@
 
 ### We build AI to protect people and shape the future.
 
-At AIAD Lab, we develop intelligent systems that detect anomalies, anticipate threats, and enhance public safety. Our research extends across cybersecurity, physical AI safety, biomedical engineering, and next-generation computing.
+At AIAD Lab, we develop intelligent systems that detect anomalies, anticipate threats, and enhance public safety. Our research spans cybersecurity, physical AI safety, biomedical engineering, and next-generation computing.
 
 ## Research Areas
 
@@ -20,7 +20,7 @@ At AIAD Lab, we develop intelligent systems that detect anomalies, anticipate th
 
 **Biomedical AI**
 
-- DNA anomaly detection and AI-assisted DNA repair research for cancer treatment
+- AI-driven approaches to detecting DNA abnormalities and supporting DNA repair in cancer treatment
 
 **Neuromorphic AI**
 
