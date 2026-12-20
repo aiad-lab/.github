@@ -1,6 +1,14 @@
-Kunsan National University
-AI-Based Anomaly Detection Lab
-We develop AI technologies that protect people and shape the future.
-At AIAD Lab, we go beyond conventional data analysis to develop Shield AI, our core research initiative dedicated to detecting anomalies and preventing threats to public safety.
+# AIAD Lab
 
-Our research also extends to Biomedical AI to help save lives and Neuromorphic AI to power the next generation of computing. Together, we push the boundaries of artificial intelligence to build a safer and more innovative future.
+**AI-Based Anomaly Detection Lab** · Kunsan National University
+
+### We build AI to protect people and shape the future.
+
+At AIAD Lab, we develop intelligent systems that detect anomalies, 
+anticipate threats, and enhance public safety.
+
+Our research spans three core areas:
+
+- **Shield AI** — Anomaly detection and intelligent threat prevention.
+- **Biomedical AI** — AI-driven approaches to healthcare and life sciences.
+- **Neuromorphic AI** — Brain-inspired intelligence for next-generation computing.
