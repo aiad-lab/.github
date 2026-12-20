@@ -1,10 +1,6 @@
-<p align="right">
-  <a href="https://github.com/aiad-lab">EN</a> · <strong>KR</strong>
-</p>
-
 # AIAD Lab
 
-**국립군산대학교 · 2026년 3월 설립**
+**국립군산대학교 · 2026년 3월 설립** &nbsp; | &nbsp; [EN](https://github.com/aiad-lab) · **KR**
 
 ### 인간을 지키고, 미래를 여는 인공지능 기술을 연구합니다.
 
