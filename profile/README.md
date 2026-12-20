@@ -28,6 +28,6 @@ At AIAD Lab, we develop intelligent systems that detect anomalies, anticipate th
 
 ## Connect with Us
 
-We welcome research collaborations and applications from prospective undergraduate and graduate researchers.
+We welcome research collaborations and partnerships with universities, research institutions, and industry partners worldwide.
 
 [Website](https://aiadlab.org/) · [Projects](https://aiadlab.org/projects) · [Contact](mailto:jko@kunsan.ac.kr)
